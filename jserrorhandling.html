@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Error Handling</title>
+</head>
+<body>
+    <h1>JavaScript Error Handling</h1>
+
+    <p id="error_messages"></p>
+
+    <script>
+        try {
+            addalert("Welcome guest");
+        }
+        catch (error) {
+            document.getElementById("error_messages").innerHTML = error.message;
+        }
+    </script>
+</body>
+</html>
